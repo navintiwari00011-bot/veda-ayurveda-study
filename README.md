@@ -1,1 +1,0 @@
-# veda-ayurveda-study
