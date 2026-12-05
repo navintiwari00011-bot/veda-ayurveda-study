@@ -1,0 +1,62 @@
+import 'mcq_model.dart';
+
+// Reviewed starter examples for demonstrating the bilingual MCQ flow.
+// Expand each chapter to 50 academically reviewed questions before production.
+const List<McqQuestion> demoMcqs = [
+  McqQuestion(
+    id: 'sam-001', subject: 'Samhita', chapter: 'Ayurveda fundamentals',
+    questionEn: 'Which three components are described in the Trisutra of Ayurveda?',
+    questionHi: 'आयुर्वेद के त्रिसूत्र में किन तीन घटकों का वर्णन है?',
+    optionsEn: ['Hetu, Linga and Aushadha', 'Dosha, Dhatu and Mala', 'Rasa, Guna and Virya', 'Roga, Rogi and Bala'],
+    optionsHi: ['हेतु, लिंग और औषध', 'दोष, धातु और मल', 'रस, गुण और वीर्य', 'रोग, रोगी और बल'],
+    correctIndex: 0,
+    explanationEn: 'Trisutra is commonly presented as Hetu (causative factors), Linga (signs and symptoms), and Aushadha (therapeutics). These organise the study of causes, clinical features and treatment.',
+    explanationHi: 'त्रिसूत्र को सामान्यतः हेतु (कारक), लिंग (लक्षण) और औषध (चिकित्सा) के रूप में बताया जाता है। यह रोग के कारण, नैदानिक लक्षण और उपचार के अध्ययन को व्यवस्थित करता है।',
+    difficulty: 'Easy',
+    sourceNote: 'Classical Ayurveda foundational concept; verify exact textual context during academic review.',
+  ),
+  McqQuestion(
+    id: 'sam-002', subject: 'Samhita', chapter: 'Ayurveda fundamentals',
+    questionEn: 'What is the primary meaning of “Swasthya” in the classical definition of health?',
+    questionHi: 'स्वास्थ्य की शास्त्रीय परिभाषा में “स्वस्थ” का प्रमुख आशय क्या है?',
+    optionsEn: ['Only absence of fever', 'Equilibrium of Dosha, Agni, Dhatu and Mala with a pleasant state of Atma, Indriya and Manas', 'Only normal body weight', 'Only absence of pain'],
+    optionsHi: ['केवल ज्वर का न होना', 'दोष, अग्नि, धातु और मल की समता तथा आत्मा, इन्द्रिय और मन की प्रसन्नता', 'केवल सामान्य वजन', 'केवल वेदना का अभाव'],
+    correctIndex: 1,
+    explanationEn: 'The classical definition describes health as balance in Dosha, Agni, Dhatu and Mala, along with a content and clear state of Atma, Indriya and Manas. It is broader than simply having no symptoms.',
+    explanationHi: 'शास्त्रीय परिभाषा में दोष, अग्नि, धातु और मल की समता तथा आत्मा, इन्द्रिय और मन की प्रसन्न अवस्था को स्वास्थ्य कहा गया है। यह केवल लक्षणों के अभाव से व्यापक अवधारणा है।',
+    difficulty: 'Easy',
+  ),
+  McqQuestion(
+    id: 'sam-003', subject: 'Samhita', chapter: 'Ayurveda fundamentals',
+    questionEn: 'Which term refers to the factors that cause or contribute to a disease?',
+    questionHi: 'रोग उत्पन्न करने वाले अथवा उसमें योगदान देने वाले कारकों को क्या कहते हैं?',
+    optionsEn: ['Hetu', 'Linga', 'Aushadha', 'Satmya'],
+    optionsHi: ['हेतु', 'लिंग', 'औषध', 'सात्म्य'],
+    correctIndex: 0,
+    explanationEn: 'Hetu denotes the etiological factors or causes associated with disease. Linga refers to clinical features, while Aushadha refers to therapeutic measures.',
+    explanationHi: 'हेतु रोग के कारणों अथवा रोगोत्पादक कारकों को कहते हैं। लिंग से नैदानिक लक्षण और औषध से चिकित्सा उपाय अभिप्रेत हैं।',
+    difficulty: 'Easy',
+  ),
+  McqQuestion(
+    id: 'sam-004', subject: 'Samhita', chapter: 'Ayurveda fundamentals',
+    questionEn: 'Which of the following is NOT one of the three components of Trisutra?',
+    questionHi: 'निम्नलिखित में से कौन त्रिसूत्र के तीन घटकों में शामिल नहीं है?',
+    optionsEn: ['Hetu', 'Linga', 'Aushadha', 'Prakriti'],
+    optionsHi: ['हेतु', 'लिंग', 'औषध', 'प्रकृति'],
+    correctIndex: 3,
+    explanationEn: 'The three components are Hetu, Linga and Aushadha. Prakriti is an important Ayurvedic concept, but it is not one of the three Trisutra components.',
+    explanationHi: 'त्रिसूत्र के घटक हेतु, लिंग और औषध हैं। प्रकृति आयुर्वेद की महत्वपूर्ण अवधारणा है, लेकिन त्रिसूत्र के तीन घटकों में शामिल नहीं है।',
+    difficulty: 'Easy',
+  ),
+  McqQuestion(
+    id: 'sam-005', subject: 'Samhita', chapter: 'Ayurveda fundamentals',
+    questionEn: 'In clinical reasoning, “Linga” primarily refers to which of the following?',
+    questionHi: 'नैदानिक विचार में “लिंग” मुख्यतः किसे दर्शाता है?',
+    optionsEn: ['Causative factors', 'Signs and symptoms', 'Medicinal preparation', 'Dietary compatibility'],
+    optionsHi: ['रोगोत्पादक कारण', 'लक्षण एवं संकेत', 'औषध निर्माण', 'आहार की अनुकूलता'],
+    correctIndex: 1,
+    explanationEn: 'Linga refers to the features by which a condition is recognised, including signs and symptoms. It helps the clinician understand the manifested state of disease.',
+    explanationHi: 'लिंग से रोग की पहचान कराने वाले संकेतों और लक्षणों का बोध होता है। इससे चिकित्सक रोग की व्यक्त अवस्था को समझता है।',
+    difficulty: 'Easy',
+  ),
+];
